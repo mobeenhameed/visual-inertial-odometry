@@ -1,0 +1,57 @@
+{
+  "output_root": "phase2_data_v2",
+  "num_sequences": 20,
+  "random_seed": 7,
+  "trajectory_family": "mixed",
+  "camera": {
+    "width": 640,
+    "height": 480,
+    "fx": 420.0,
+    "fy": 420.0,
+    "cx": 320.0,
+    "cy": 240.0,
+    "distortion": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frame_skip": 10
+  },
+  "rates": {
+    "imu_hz": 1000,
+    "duration_s": 8.0
+  },
+  "motion": {
+    "max_roll_deg": 45.0,
+    "max_pitch_deg": 45.0,
+    "max_yaw_rate_deg_s": 220.0,
+    "max_speed_m_s": 6.0,
+    "max_acc_m_s2": 12.0,
+    "z_min_m": 2.0,
+    "z_max_m": 8.0
+  },
+  "imu": {
+    "gyro_noise_std": 0.005,
+    "accel_noise_std": 0.08,
+    "gyro_bias_rw_std": 0.0001,
+    "accel_bias_rw_std": 0.002,
+    "gravity_m_s2": 9.81,
+    "use_bias_random_walk": true
+  },
+  "scene": {
+    "plane_size_m": 300.0,
+    "texture_glob": "textures/*.jpg",
+    "texture_scale_min": 0.04,
+    "texture_scale_max": 0.20,
+    "avoid_plane_edge_margin_m": 60.0,
+    "render_engine": "BLENDER_EEVEE",
+    "render_samples": 1
+  },
+  "split": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  }
+}

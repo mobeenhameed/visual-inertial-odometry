@@ -1,0 +1,7 @@
+Model,sequence,rmse_ate_m
+vision,sequence_0001_circle_arc_aerial_grass_rock_diff_4k,5.072530
+vision,sequence_0032_hover_yaw_translate_cartoon_road_map,2.267015
+vision,sequence_0012_figure8_coast_land_rocks_01_diff_4k,3.518520
+vision,sequence_0004_figure8_aerial_rocks_04_diff_4k,2.441141
+vision,sequence_0031_line_turn_bursts_cartoon_road_map,1.431838
+vision,sequence_0020_figure8_rocky_terrain_02_diff_4k,2.893860

@@ -1,0 +1,10 @@
+Model,sequence,rmse_ate_m
+vision,sequence_0012_circle_arc_city_road_play_mat,3.978516
+vision,sequence_0004_figure8_city_road_play_mat,1.905459
+vision,sequence_0010_hover_yaw_translate_city_road_play_mat,1.544897
+imu,sequence_0012_circle_arc_city_road_play_mat,1.672128
+imu,sequence_0004_figure8_city_road_play_mat,2.791741
+imu,sequence_0010_hover_yaw_translate_city_road_play_mat,2.749352
+fusion,sequence_0012_circle_arc_city_road_play_mat,3.178448
+fusion,sequence_0004_figure8_city_road_play_mat,2.719085
+fusion,sequence_0010_hover_yaw_translate_city_road_play_mat,2.008394
